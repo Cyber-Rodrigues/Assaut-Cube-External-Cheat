@@ -9,10 +9,10 @@ Projeto educacional desenvolvido em **Python** focado em engenharia reversa, lei
 ## 📸 Screenshots
 
 ### Overlay em execução (In-Game)
-![Overlay em execução](Screenshot_1.jpg)
+![Overlay em execução](Screenshot_1.png)
 
 ### ESP Ativo (Box, Names, Health Bar e Crosshair)
-![ESP Ativo](Screenshot_4.jpg)
+![ESP Ativo](Screenshot_4.png)
 
 ### Menu — Aba Visuals (ESP)
 ![Menu ESP](Screenshot_3.png)
